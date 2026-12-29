@@ -1,0 +1,7 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.4",
+  "Category": "Games",
+  "Description": "UT2027 futuristic arena shooter prototype",
+  "Modules": [{"Name": "UT2027", "Type": "Runtime", "LoadingPhase": "Default"}]
+}
